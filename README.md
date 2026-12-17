@@ -1,9 +1,9 @@
-﻿<h1 align="center">Little Tasks - Kotlin</h1>
+<h1 align="center">Little Tasks - Kotlin</h1>
 
 <p align="center">
  <a><img alt="Min SDK" src="https://img.shields.io/badge/Min SDK-24-020290?logo=android&logoColor=white"/></a>
  <a><img alt="Target SDK" src="https://img.shields.io/badge/Target SDK-37-0EB265?logo=android&logoColor=0EB265"/></a>
- <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.4.20-blue?logo=kotlin&logoColor=white"/></a>
+ <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.5.0-blue?logo=kotlin&logoColor=white"/></a>
  <a href="https://opensource.org/licenses/MIT"><img alt="License" src="https://img.shields.io/badge/License-MIT-CC9900?logo=MIT&logoColor=white"/></a>
 </p>
 
@@ -77,7 +77,7 @@ Logout | Share App | Privacy Policy
 
 ---
 
-### ✨ Core Functionalities
+### ? Core Functionalities
 *   **Robust Authentication Flow**: Secure identity management via **Firebase Authentication**.
 *   **Dynamic Task & Plan Orchestration**: Full CRUD operations for managing tasks, categories, and plans through a refined interface.
 *   **Granular Category & Object Management**: Organize tasks and plans effectively by categories and custom objects.
@@ -87,7 +87,7 @@ Logout | Share App | Privacy Policy
 
 ---
 
-## 🛠️ Built With
+## ??? Built With
 *   **Language:** [Kotlin](https://kotlinlang.org/)
 *   **UI Framework:** Material Design 3, ViewBinding
 *   **Database:** [Room](https://developer.android.com/training/data-storage/room)
@@ -97,30 +97,30 @@ Logout | Share App | Privacy Policy
 
 ---
 
-### 🏗️ Technical Architecture
+### ??? Technical Architecture
 The application is engineered using **MVVM (Model-View-ViewModel)** architectural patterns, strictly adhering to **Clean Architecture** principles to promote modularity and ease of maintenance.
 
 ```text
 app/src/main/java/com/flatcode/littletasks/
-├── db/                 # Room Database Configuration & DAOs
-├── di/                 # Dependency Injection (Hilt modules)
-├── model/              # Data Entities & Models
-├── repository/         # Repository Pattern Implementation
-├── ui/                 # Presentation Layer (Activities, Fragments & ViewModels)
-│   ├── auth/           # Authentication (Login, Register, Forget Password)
-│   ├── category/       # Category Management & Tasks
-│   ├── main/           # Main Dashboard, Home & Splash
-│   ├── objects/        # Objects Management
-│   ├── plan/           # Plan Operations
-│   ├── profile/        # Profile & Favorites
-│   ├── settings/       # Settings & Privacy Policy
-│   └── task/           # Task Operations (Add, Edit, View)
-└── utils/              # Extensions, Constants & Utility Classes
++-- db/                 # Room Database Configuration & DAOs
++-- di/                 # Dependency Injection (Hilt modules)
++-- model/              # Data Entities & Models
++-- repository/         # Repository Pattern Implementation
++-- ui/                 # Presentation Layer (Activities, Fragments & ViewModels)
+�   +-- auth/           # Authentication (Login, Register, Forget Password)
+�   +-- category/       # Category Management & Tasks
+�   +-- main/           # Main Dashboard, Home & Splash
+�   +-- objects/        # Objects Management
+�   +-- plan/           # Plan Operations
+�   +-- profile/        # Profile & Favorites
+�   +-- settings/       # Settings & Privacy Policy
+�   +-- task/           # Task Operations (Add, Edit, View)
++-- utils/              # Extensions, Constants & Utility Classes
 ```
 
 ---
 
-## 🚀 Getting Started
+## ?? Getting Started
 
 ### Prerequisites
 *   Android Studio Ladybug or newer.
@@ -139,7 +139,7 @@ app/src/main/java/com/flatcode/littletasks/
 
 ---
 
-### 🛠️ Technology Stack
+### ??? Technology Stack
 *   **Language**: Kotlin (Modern, expressive, and safe development).
 *   **Dependency Injection**: **Dagger Hilt** (Simplified, standard DI for Android).
 *   **Cloud Infrastructure**: **Firebase** (Scalable authentication and real-time NoSQL storage).
@@ -149,7 +149,7 @@ app/src/main/java/com/flatcode/littletasks/
 
 ---
 
-## 🔗 Links & Resources
+## ?? Links & Resources
 *   **Legacy Versions:**
     *   [Kotlin Old Code Version](https://github.com/selimdawa/LittleTasksKotlinOld/)
     *   [Java Old Code Version](https://github.com/selimdawa/LittleTasks/)
@@ -157,5 +157,5 @@ app/src/main/java/com/flatcode/littletasks/
 
 ---
 
-## 📜 License
+## ?? License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
